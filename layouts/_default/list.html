@@ -1,0 +1,13 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ with .Content }}<div>{{ . }}</div>{{ end }}
+<ul class="blog-posts">
+  {{ range .Pages.ByDate.Reverse }}
+  <li>
+    {{ if .IsPage }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format (default "2006-01-02" $.Site.Params.dateFormat) }}</time> {{ end }}
+    <a href="{{ .Permalink }}">{{ .Title }}</a>
+  </li>
+  {{ else }}<li>No articles found.</li>{{ end }}
+</ul>
+{{ if .Data.Singular }}<p><a href="{{ "blog/" | relURL }}">All articles</a></p>{{ end }}
+{{ end }}
