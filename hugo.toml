@@ -37,8 +37,14 @@ enableRobotsTXT = true
   companionName = "French articles"
   companionURL = "https://articles.pierrehenry.be/"
   blogLabel = "Blog"
+  aboutLabel = "About Pierre-Henry"
+  aboutURL = "about/"
   discoveryPurpose = "Engineering notes and personal reflections by software engineer Pierre-Henry Soria."
   discoveryTopics = "Topics include software engineering, AI, product development, entrepreneurship, productivity, money and digital nomad life."
+
+[[module.imports]]
+  path = "github.com/pH-7/hugo-seo-discovery"
+  version = "v0.2.0"
 
 [outputFormats.LLMS]
   mediaType = "text/plain"
