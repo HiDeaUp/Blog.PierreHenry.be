@@ -59,4 +59,3 @@ Having a personal career path is crucial. Know where you want to go. Otherwise, 
 > “If you try to plant a tree on concrete, it won’t grow. But if you plant it in good soil, it’ll thrive. Same with us.”
 
 ---
-#

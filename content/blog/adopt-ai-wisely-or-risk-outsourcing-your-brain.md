@@ -79,5 +79,3 @@ Let’s go. Let’s do it. Let’s be better.
 🤔 [Learn more about me on Dev.to](https://dev.to/pierre)
 
 ---
-
-#
