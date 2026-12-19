@@ -232,11 +232,16 @@ def looks_english(path: Path, metadata: dict[str, str], body: str) -> bool:
     return True
 
 
+# Spelling variants must share one Hugo taxonomy page and output path.
+TAG_ALIASES = {"occams razor": "occam's razor", "occam’s razor": "occam's razor"}
+
+
 def split_tags(raw_tags: str) -> list[str]:
     tags = [tag.strip().lower() for tag in raw_tags.split(",") if tag.strip()]
     seen: set[str] = set()
     unique_tags: list[str] = []
     for tag in tags:
+        tag = TAG_ALIASES.get(tag, tag)
         if tag not in seen:
             unique_tags.append(tag)
             seen.add(tag)
