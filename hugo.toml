@@ -23,6 +23,43 @@ enableRobotsTXT = true
   enablePostNavigator = true
   dateFormat = "2006-01-02"
 
+[params.ph7SEO]
+  authorName = "Pierre-Henry Soria"
+  authorDisplayName = "Pierre-Henry"
+  authorURL = "https://pierrehenry.dev"
+  authorProfiles = ["https://github.com/pH-7", "https://www.linkedin.com/in/ph7enry/"]
+  socialImage = "og-image.png"
+  socialImageAlt = "Pierre-Henry at home, playing a compact keyboard."
+  socialImageWidth = 1200
+  socialImageHeight = 630
+  socialLocale = "en_US"
+  twitterHandle = "@phenrysay"
+  companionName = "French articles"
+  companionURL = "https://articles.pierrehenry.be/"
+  blogLabel = "Blog"
+  discoveryPurpose = "Engineering notes and personal reflections by software engineer Pierre-Henry Soria."
+  discoveryTopics = "Topics include software engineering, AI, product development, entrepreneurship, productivity, money and digital nomad life."
+
+[outputFormats.LLMS]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "LLMS"]
+
+[services.rss]
+  limit = 50
+
+[related]
+  includeNewer = true
+  threshold = 80
+  toLower = true
+  [[related.indices]]
+    name = "tags"
+    weight = 100
+
 [markup]
   [markup.highlight]
     style = "friendly"

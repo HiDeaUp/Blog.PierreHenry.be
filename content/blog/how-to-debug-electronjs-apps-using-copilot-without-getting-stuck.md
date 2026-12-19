@@ -84,4 +84,3 @@ I love playing with effects like glow and background boxes. Even if something br
 - Iteration is key. Keep testing, rolling back, and improving your app.
 
 ---
-#
