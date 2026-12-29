@@ -91,4 +91,4 @@ And, funnily enough, if I happen to be walking past a nice little café in the m
 
 ---
 
-If you’re the one going for a walk, you can take [El and me along on our podcast](https://podcasts.ph7.me). Before you put your earphones on, though, is there someone you could give their Thursday back to?
+If you fancy a bit of company on your walk, pick an episode of [The P&L Show](https://podcasts.ph7.me). Before you put your earphones on, though, is there someone you could give their Thursday back to?
