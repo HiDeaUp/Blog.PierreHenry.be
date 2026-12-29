@@ -69,6 +69,10 @@ For a task that modifies data or contacts people, I check at least:
 - an alert that explains the problem;
 - a method to stop, resume, or reverse the operation.
 
+Here's a dry run I like. Give two people the same fictional refund in a sandbox. Stop them both immediately after they check that the customer hasn't been refunded yet. Now let them continue. If they can both approve the same refund, your procedure is missing a decision about who can claim it. A second run tomorrow morning would have missed that bug.
+
+For an example you can repeat in two terminals, see [what happens when two people book the last appointment](/blog/test-ai-generated-code-concurrent-bookings/).
+
 I also test missing inputs, network delays, and unexpected responses. The happy path proves that the script can work. Failure cases show whether it can be operated.
 
 ## I Apply the Same Rule to AI Agents
