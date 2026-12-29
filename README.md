@@ -25,8 +25,10 @@ brew install hugo
 Import the English articles into the Hugo content folder:
 
 ```bash
-python3 scripts/import_articles.py --clean
+python3 scripts/import_articles.py --only-new --include-slug 'reviewed-slug'
 ```
+
+Replace `reviewed-slug` with the slug of the source’s optimized title. For routine additions use `--only-new`. This also checks YouTube and Medium IDs, so a new headline cannot re-import an existing source. Review similar topics manually before publishing. Use `--clean` only when intentionally rebuilding the entire collection.
 
 Run the site locally:
 
