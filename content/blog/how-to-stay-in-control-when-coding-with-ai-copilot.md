@@ -39,6 +39,8 @@ itemCount = 0;
 
 Ask yourself: Do I really need to reset `itemCount` here? What’s the context? Is this introducing a bug or hiding a problem? Don’t just accept it. Sometimes Copilot will add things that seem logical but don’t fit your use case. That’s why you need to review every suggestion, just like you would with a junior developer’s pull request.
 
+Here’s a question I’d put in a code review for a search API. Can I go straight from the first page to page five? A cursor can be a perfectly reasonable suggestion for scrolling through results. Giving somebody a numbered link asks something quite different of the API. [Try the two queries with four gyms](/blog/mongodb-pagination-jump-to-page-five/) and see what happens when a fifth one opens.
+
 ### Don’t Let Shortcuts Become Dead Ends
 
 Here’s the thing: using AI is still pretty new. We’ve only had these tools for a few years, and we’re all still figuring out how to use them best. It takes time to adjust. But you want to use the latest and best technology to be quicker and better. Just remember, being quicker without reading or questioning Copilot won’t actually make you faster in the long run. It might feel like it, but eventually, you’ll hit a wall. That’s when the problems start.
