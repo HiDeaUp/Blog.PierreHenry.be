@@ -21,7 +21,7 @@ Say I've booked the last appointment you have on Friday. I've received the confi
 
 Which one of us is going home?
 
-{{< figure src="/images/blog/reviewing-code.webp" alt="A microphone above my laptop with the editor and coding assistant open." title="Reviewing a suggestion at my desk" caption="Reviewing a suggestion at my desk – Photo by Pierre-Henry" >}}
+{{< figure src="/images/blog/two-chairs-one-appointment.webp" alt="Two leather armchairs facing each other across a coffee table by the fire." title="There’s a chair for each of us. We’ve only got one appointment." caption="There’s a chair for each of us. We’ve only got one appointment. – Photo by Pierre-Henry" >}}
 
 ## The test I'd expect to pass
 

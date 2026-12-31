@@ -38,7 +38,7 @@ I’d have been delighted with one of mine, thank you very much!
 
 I like the simplicity of being able to choose my photographs, play around with the way I want to display them and get my image. And I like doing the whole thing locally. It seemed a bit comical to have written the application exactly the way I wanted it and then have to go looking for somebody else’s when I went out.
 
-{{< figure src="/images/blog/five-photos-six-frames.webp" alt="My laptop on the grass by the harbour, with the masts of the boats in the background." title="Would you mind putting the harbour in the first frame for me?" caption="Would you mind putting the harbour in the first frame for me? – Photo from Pierre-Henry’s collection" >}}
+{{< figure src="/images/blog/harbour-reflections.webp" alt="Red and white sailing boats reflected in the still water of the harbour." title="Would you mind putting the harbour in the first frame for me?" caption="Would you mind putting the harbour in the first frame for me? – Photo by Pierre-Henry" >}}
 
 ## Can I have five photos, please?
 

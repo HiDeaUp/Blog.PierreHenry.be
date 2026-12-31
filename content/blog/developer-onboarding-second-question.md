@@ -26,7 +26,7 @@ I’ve been an onboarding buddy on several occasions in companies I’ve worked 
 
 Now, if I’m your buddy, which one of us do you reckon should be doing the walking?
 
-{{< figure src="/images/blog/developer-onboarding-second-question.webp" alt="Pierre-Henry at his desk at Sine, holding the box of his new laptop." title="Unwrapping my new laptop at Sine" caption="Unwrapping my new laptop at Sine – Photo from Pierre-Henry’s collection" >}}
+{{< figure src="/images/blog/welcoming-committee.webp" alt="A pug standing on the tiles, looking straight up at the camera." title="I think I know who’s going to show me around. Who do I ask about the code?" caption="I think I know who’s going to show me around. Who do I ask about the code? – Photo by Pierre-Henry" >}}
 
 ## I’ve got my laptop. Who’s the guy sitting over there?
 

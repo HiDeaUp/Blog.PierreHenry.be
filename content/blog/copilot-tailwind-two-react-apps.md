@@ -36,7 +36,7 @@ At one point, I interrupted Copilot. I asked it to carry on from where it had st
 
 You know what’s quite funny? I was wondering whether Copilot would remember where it had got up to. It didn’t occur to me to ask myself the same question.
 
-{{< figure src="/images/blog/copilot-tailwind-two-react-apps.webp" alt="A takeaway coffee in front of my laptop with Codex open in a café." title="Another coding session, this time with Codex" caption="Another coding session, this time with Codex – Photo by Pierre-Henry" >}}
+{{< figure src="/images/blog/two-lit-pillars.webp" alt="Two stone pillars lit with different coloured waves at dusk." title="I’ve opened both projects. Now, which one did I ask you to put Tailwind in?" caption="I’ve opened both projects. Now, which one did I ask you to put Tailwind in? – Photo by Pierre-Henry" >}}
 
 I had the word *fitness* in mind. Perfectly good context for you and me to have a conversation about what I’m building. Now, which of the three directories would you like me to run Yarn in?
 

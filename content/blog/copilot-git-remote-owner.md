@@ -20,7 +20,7 @@ I was working on a language learning application. At one stage I was going throu
 
 I even gave it the Git remote for the new repository. How nice of me.
 
-{{< figure src="/images/blog/copilot-git-remote-owner.webp" alt="Pierre-Henry working on a laptop by a café window, a green cup beside the keyboard." title="Just one more thing before my coffee" caption="Just one more thing before my coffee – Photo from Pierre-Henry’s collection" >}}
+{{< figure src="/images/blog/coffee-before-pushing.webp" alt="A black mug on a café counter." title="I was on my way to make a coffee. Hang on a minute. Why is my name in there?" caption="I was on my way to make a coffee. Hang on a minute. Why is my name in there? – Photo by Pierre-Henry" >}}
 
 ## I recognised my own username
 

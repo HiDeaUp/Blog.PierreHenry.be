@@ -39,7 +39,7 @@ Mind you, you’re still waiting for me to tell you what to display on your iPho
 
 Let me give you a little exercise you can actually try with your team. For the sake of the example, imagine we’re building a client management application for a freelancer.  You’d like me to give you a list of your projects.
 
-{{< figure src="/images/blog/one-api-four-clients-two-websites.webp" alt="A heading selected in a web page editor on my laptop screen." title="Where would you put the client’s name?" caption="A page I was editing. Let’s borrow the idea of a client dashboard for a minute. – Photo by Pierre-Henry" >}}
+{{< figure src="/images/blog/water-lilies.webp" alt="Yellow water lilies scattered across a pond at the edge of a wood." title="You’ve called them both Website. How do I know which one belongs to the florist?" caption="You’ve called them both Website. How do I know which one belongs to the florist? – Photo by Pierre-Henry" >}}
 
 I’ll send the four of you exactly the same little bit of JSON. We can do the whole exercise without starting a server.
 

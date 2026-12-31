@@ -40,7 +40,7 @@ Don’t add comments.
 
 Beautiful! I’ve managed to save myself quite a few words. I’ve also managed to say something I don’t agree with.
 
-{{< figure src="/images/blog/two-files-one-rule.webp" alt="A coffee and my laptop with a code editor open beside the window." title="How much of that comment would you keep if you could rename the function?" caption="How much of that comment would you keep if you could rename the function? – Photo from Pierre-Henry’s collection" >}}
+{{< figure src="/images/blog/two-lamps.webp" alt="Two lamps hanging from a single iron arch above the rooftops." title="I’ve just changed the rule on the left. Would you mind doing the other one?" caption="I’ve just changed the rule on the left. Would you mind doing the other one? – Photo by Pierre-Henry" >}}
 
 ## I’d be very happy to have that particular comment
 

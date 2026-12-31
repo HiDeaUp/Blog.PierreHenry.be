@@ -24,7 +24,7 @@ I’d like to try a little exercise with you before I give anybody else any work
 
 **Which of my two tickets would you reopen?**
 
-{{< figure src="/images/blog/two-tickets-one-draft.webp" alt="My laptop open in a code editor beside a notebook and a tall iced coffee at a café." title="I can see both branches from here. Where can I try them together?" caption="I can see both branches from here. Where can I try them together? – Photo from Pierre-Henry’s collection" >}}
+{{< figure src="/images/blog/bridge-across-the-inlet.webp" alt="A green suspension bridge stretching from the beach towards the mountains." title="I’ve tried it from both ends. Can I get all the way across?" caption="I’ve tried it from both ends. Can I get all the way across? – Photo by Pierre-Henry" >}}
 
 ## You can have whichever ticket you fancy
 

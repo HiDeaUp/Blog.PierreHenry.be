@@ -19,7 +19,7 @@ So I asked GitHub Copilot about it. And, funnily enough, it suggested keeping wh
 
 Then I thought of the person who’s on page one and fancies going straight to **page five**. What on earth am I going to put in the cursor?
 
-{{< figure src="/images/blog/gym-search.webp" alt="An empty gym with weight benches beside tall windows." title="How many pages would you go through to find this gym?" caption="How many pages would you go through to find this gym? – Photo by Pierre-Henry" >}}
+{{< figure src="/images/blog/empty-gym.webp" alt="An empty weights room with a bench by the window." title="How many pages would you go through to find this gym?" caption="How many pages would you go through to find this gym? – Photo by Pierre-Henry" >}}
 
 ## Try it with four gyms
 

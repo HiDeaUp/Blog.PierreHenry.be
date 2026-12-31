@@ -36,7 +36,7 @@ Have a look at the two screens. Same person, same city, same results. You can si
 
 Now, could I take the phone with me and leave the laptop on the table?
 
-{{< figure src="/images/blog/near-me-brussels-paris.webp" alt="My laptop by the window overlooking the city, with its screen off." title="From here I can see the city. Which one am I looking for?" caption="From here I can see the city. Which one am I looking for? – Photo from Pierre-Henry’s collection" >}}
+{{< figure src="/images/blog/city-across-the-river.webp" alt="Church spires across the river under a blue sky." title="I can tell you where I took this. How would you know where I want to go?" caption="I can tell you where I took this. How would you know where I want to go? – Photo by Pierre-Henry" >}}
 
 ## I’ll be in Paris tomorrow. Could I have a look today?
 

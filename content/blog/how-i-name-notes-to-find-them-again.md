@@ -41,7 +41,7 @@ I’d be much happier coming across a note called **The same gym turns up on two
 
 That’s the bit I find particularly interesting. The day I need my note again, I might be the chap I was *before* I read the article.
 
-{{< figure src="/images/blog/how-i-name-notes-to-find-them-again.webp" alt="A coffee mug and a small tripod beside a computer screen on a wooden table." title="Could I explain it to you with the tab closed?" caption="Could I explain it to you with the tab closed? – Photo by Pierre-Henry" >}}
+{{< figure src="/images/blog/forest-under-snow.webp" alt="Snow-covered fir trees on a mountainside overlooking the water." title="Forest. I could have told you that much before I opened my notes." caption="Forest. I could have told you that much before I opened my notes. – Photo by Pierre-Henry" >}}
 
 ## Let me borrow your laptop for a minute
 

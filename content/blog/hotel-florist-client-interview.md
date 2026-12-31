@@ -27,7 +27,7 @@ I was having a look at [Djordje Varda’s work](https://www.djordjevarda.com/). 
 
 I could have shown you the flowers straight away.
 
-{{< figure src="/images/blog/hotel-florist-client-interview.webp" alt="A pair of lift doors beside an illuminated panel in a hotel hallway." title="Will the flowers fit in the lift?" caption="I took this in another hotel. Would your arrangement fit in here? – Photo by Pierre-Henry" >}}
+{{< figure src="/images/blog/lobby-in-the-morning.webp" alt="Sunlight falling across an ornate mirror and a gilt table in a pink lobby." title="Where would you put the flowers? And how would you get them there?" caption="Where would you put the flowers? And how would you get them there? – Photo by Pierre-Henry" >}}
 
 ## How do you get that lot through the door?
 
