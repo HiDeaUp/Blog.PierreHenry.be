@@ -18,7 +18,7 @@ That list explained what the software could do. It did not explain what building
 
 pH7CMS, now called [pH7Builder](https://github.com/pH7Software/pH7-Social-Dating-CMS), is an open-source PHP project for dating services and online communities. Building it forced me to think beyond one page or one isolated feature.
 
-{{< figure src="/images/blog/ph7cms/ph7cms-2014-interface.webp" alt="pH7CMS registration interface in 2014" title="The pH7CMS Interface in 2014" caption="A pH7CMS interface published with my original article in 2014. The design is dated, but it records a real stage of the project." >}}
+{{< figure src="/images/blog/arch-by-the-sea.webp" alt="A natural arch in a dark cliff above the sea." title="Take a little bit out of the middle. What else have I just changed?" caption="Take a little bit out of the middle. What else have I just changed? – Photo by Pierre-Henry" >}}
 
 ## A Platform Is a System of Connected Decisions
 
