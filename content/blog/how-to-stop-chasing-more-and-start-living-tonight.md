@@ -16,6 +16,8 @@ We all want to be happier, more productive, and more fulfilled. But too often, w
 
 I’ve been there myself. As an engineer, I once dreamed of working for the biggest names in tech. I spent sleepless nights in Dublin, working in a 24-hour Starbucks just to keep up with my ambitions. I remember the security guard waking me up if I nodded off: at least it kept me going! But looking back, I wonder: what was I really chasing?
 
+Funnily enough, when I started writing [*Before the City Opens*](/about/#my-book), I wanted to know what the whole thing looked like from his end. From where I was sitting, I was working on a particularly interesting bit of code. From where he was standing, I’d been staring at the inside of my eyelids.
+
 ## The Trap of “One Day”
 
 Many of us fall into the trap of thinking, “I’ll enjoy life when I retire,” or “Once I reach this goal, then I’ll be happy.” But life doesn’t always wait for us. I’ve seen people work hard their whole lives, only to face illness or fatigue just as they reach retirement. By then, the energy and health to enjoy life’s pleasures can be gone.

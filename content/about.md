@@ -17,6 +17,16 @@ My work sits at the intersection of engineering, product thinking, and practical
 
 I also write and journal to clarify ideas, document what I learn, and share perspectives on technology, intentional work, and building a meaningful life.
 
+## Before the City Opens {#my-book}
+
+I’ve got a little problem with the opening of my book. I know exactly what the chap in the coffee shop in Dublin did for me. I haven’t the foggiest idea what his name was.
+
+He worked security there. I’d go in because the place was open 24 hours a day and I wanted to get a good night’s work done. I’d love to know how much of that work he actually saw me do.
+
+When I sat down to write my autobiographical novel, *Before the City Opens*, I gave him the opening. I’m writing it in English and French. If you’d like to [meet him in French](https://articles.pierrehenry.be/about/#mon-roman), the book’s called *La ville ouvre de l’intérieur*.
+
+If you happen to read French, [*Entre deux adresses – Le goût de l’aventure*](https://articles.pierrehenry.be/about/#entre-deux-adresses) is already out. It’s the one in which I go on holiday to Guadeloupe with a rather large book on compilers. I’d be curious to know what you took on your last holiday. :-)
+
 ## Outside Software
 
 I am a nature lover with a focus on reading non-fiction, life optimisation, minimalism, and self-sufficiency. Time outdoors, thoughtful books, and smaller, well-designed routines help me keep a clear perspective while working on ambitious projects.
