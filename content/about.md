@@ -21,17 +21,23 @@ I also write and journal to clarify ideas, document what I learn, and share pers
 
 ### Before the City Opens {#my-book}
 
-I’ve got a little problem with the opening of my book. I know exactly what the chap in the coffee shop in Dublin did for me. I haven’t the foggiest idea what his name was.
+I’m writing an autobiographical novel in English and French. The first person you meet is a chap in Dublin whose first name I don’t even know.
 
-He worked security there. I’d go in because the place was open 24 hours a day and I wanted to get a good night’s work done. I’d love to know how much of that work he actually saw me do.
+He worked security in a coffee shop that stayed open all night. I’d go there to get a good night’s work done. Every so often, he’d come over and wake me up.
 
-When I sat down to write my autobiographical novel, *Before the City Opens*, I gave him the opening. I’m writing it in English and French. If you’d like to [meet him in French](https://articles.pierrehenry.be/about/#mon-roman), the book’s called *La ville ouvre de l’intérieur*.
+I’ve written about [those nights in Dublin](/blog/how-to-stop-chasing-more-and-start-living-tonight/). It was only when I started the book that I wondered how much of my programming he’d actually seen me do.
+
+In the first chapter, we’re in London. This time I’m behind the counter. If you’d be kind enough to order your coffee in French, I’d be ever so grateful. It’s my first day in English. :-)
+
+The French title is [*La ville ouvre de l’intérieur*](https://articles.pierrehenry.be/about/#mon-roman).
 
 ### Entre deux adresses – Le goût de l’aventure {#entre-deux-adresses}
 
-What do you take to the beach with you? In July 2011, I went to Guadeloupe with a book on compilers. You can imagine how far I got with my reading. Every few pages, I’d put the book down to try something out in the programming language I was writing. :-)
+I went to Guadeloupe in July 2011 with a rather large book on compilers. Every few pages I’d put it down to try something out in the programming language I was writing. You can imagine how long it took me to get through a chapter.
 
-I tell that story in *Entre deux adresses*. If you read French, you can [pick up the paperback on Amazon France](https://www.amazon.fr/dp/B0HXC7JD2L) or [see the other editions on my French blog](https://articles.pierrehenry.be/about/#entre-deux-adresses).
+Years later, I got to write a chapter of my own about that book. I called it *Le Livre du dragon*. Have a look at the cover of *Compilers: Principles, Techniques, and Tools* and you’ll see why.
+
+I wrote *Entre deux adresses* in French. The third edition includes eight new chapters. You can [get the paperback on Amazon.fr](https://www.amazon.fr/dp/B0HXC7JD2L) or [find the hardback and Kindle links on my French blog](https://articles.pierrehenry.be/about/#entre-deux-adresses).
 
 ## Outside Software
 
