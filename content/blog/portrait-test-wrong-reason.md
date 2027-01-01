@@ -22,9 +22,9 @@ In [a video I made for software engineers](https://youtube.com/watch?v=U9pGZNXwE
 
 I’ve put together an example for you. I’ll let you be my coding agent for a couple of minutes. Would you mind writing me a test? I’ll supply the photograph.
 
-{{< figure src="/images/blog/three-pixels-short.webp" alt="A narrow opening at the top of a sunlit stone wall with white clouds drifting across a deep blue sky." title="Would you accept my photograph?" caption="It’s the little opening in the wall I wanted you to see. Would you have a look at the width of the picture as well, please? – Photo by Pierre-Henry" >}}
+{{< figure src="/images/blog/stone-wall-opening.webp" link="/images/blog/stone-wall-opening.webp" alt="A narrow opening at the top of a sunlit stone wall with white clouds drifting across a deep blue sky." title="Would you accept my photograph?" caption="It’s the little opening in the wall I wanted you to see. Would you have a look at the width of the picture as well, please? – Photo by Pierre-Henry" >}}
 
-I cropped a small preview from my Photos library and took out the bottom of the picture. There are **247 pixels across and 266 from top to bottom**. If you fancy checking my figures, save the WebP file above. The dimensions we’ll use are the ones you see when the picture is the right way up.
+I cropped the bottom off my photograph. For our little exercise, I’ve made you [a small WebP copy](/images/blog/three-pixels-short.webp). Save that one and have a look at its dimensions. You should get **247 pixels across and 266 from top to bottom**. If you click on the photograph above, you’ll get the larger version.
 
 ## Which line said no?
 
