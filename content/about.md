@@ -17,7 +17,9 @@ My work sits at the intersection of engineering, product thinking, and practical
 
 I also write and journal to clarify ideas, document what I learn, and share perspectives on technology, intentional work, and building a meaningful life.
 
-## Before the City Opens {#my-book}
+## My books {#books}
+
+### Before the City Opens {#my-book}
 
 I’ve got a little problem with the opening of my book. I know exactly what the chap in the coffee shop in Dublin did for me. I haven’t the foggiest idea what his name was.
 
@@ -25,7 +27,11 @@ He worked security there. I’d go in because the place was open 24 hours a day 
 
 When I sat down to write my autobiographical novel, *Before the City Opens*, I gave him the opening. I’m writing it in English and French. If you’d like to [meet him in French](https://articles.pierrehenry.be/about/#mon-roman), the book’s called *La ville ouvre de l’intérieur*.
 
-If you happen to read French, [*Entre deux adresses – Le goût de l’aventure*](https://articles.pierrehenry.be/about/#entre-deux-adresses) is already out. It’s the one in which I go on holiday to Guadeloupe with a rather large book on compilers. I’d be curious to know what you took on your last holiday. :-)
+### Entre deux adresses – Le goût de l’aventure {#entre-deux-adresses}
+
+What do you take to the beach with you? In July 2011, I went to Guadeloupe with a book on compilers. You can imagine how far I got with my reading. Every few pages, I’d put the book down to try something out in the programming language I was writing. :-)
+
+I tell that story in *Entre deux adresses*. If you read French, you can [pick up the paperback on Amazon France](https://www.amazon.fr/dp/B0HXC7JD2L) or [see the other editions on my French blog](https://articles.pierrehenry.be/about/#entre-deux-adresses).
 
 ## Outside Software
 

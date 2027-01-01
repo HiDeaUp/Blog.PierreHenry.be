@@ -35,6 +35,10 @@ The second key is to see your goal clearly. Map out your dream lifestyle. When y
 
 One thing that helped me was setting my phone and computer backgrounds to images of places I wanted to visit. For example, when I dreamed of spending time in Iceland, I filled my environment with photos of its landscapes and landmarks. This constant visual reminder kept my goal alive and pushed me to take real steps, like booking a ticket and arranging time off.
 
+Funnily enough, one of my favourite photographs from that trip would have been a bit of a nuisance as a reminder. There’s a bit of foam caught between two rocks, little black pebbles and a grey sky. Had I put it on my laptop before going, I’d have had to write “Iceland” underneath it. :-)
+
+I took it in September 2017. Years later, when I sat down to write [*Entre deux adresses*](/about/#entre-deux-adresses), my book in French, that’s where I started. I can look at that little patch of beach now and tell you about an entire island.
+
 When you see your dream every day, your mind starts to spot opportunities that can help you get there. It’s like when you’re obsessed with solving a problem; your brain keeps looking for clues. The more you focus on your goal, the more you notice the right people, events, or resources that can help you.
 
 > *“What you think, you become. What you feel, you attract. What you imagine, you create.”*  
