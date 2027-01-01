@@ -16,17 +16,21 @@ See the little opening in the tower? There’s another one just underneath it.
 
 Would you mind telling me what you can see inside?
 
-{{< figure src="/images/blog/window-in-the-tower.webp" alt="Two small dark openings, one above the other, in a square stone tower on the hill behind the rooftops." link="/images/blog/tower-full-size.webp" title="Click to open the 4,608-pixel photograph." caption="I’ve got a very good view of the tower. I’m curious to know what the view’s like from up there. – Photo by Pierre-Henry" >}}
+{{< figure src="/images/blog/window-in-the-tower.webp?v=2" alt="Two small dark openings, one above the other, in a square stone tower on the hill behind the rooftops." link="/images/blog/tower-full-size.webp" title="Click to open the 4,608-pixel photograph." caption="I’ve got a very good view of the tower. I’m curious to know what the view’s like from up there. – Photo by Pierre-Henry" >}}
 
-Ah, the photograph’s a little bit too small. You’d like me to send you a bigger one?
+Can you see the bars across the lower one? Now, would you mind having a look at [the first photograph I put on this page](/images/blog/tower-330.webp)?
 
-I’ve got one here that’s 1,440 pixels wide. Actually, hang on a second. Before I send it to you, I’d better tell you where I got it from.
+“Pierre-Henry, I can hardly see the window!”
 
-I took the little 330-pixel photograph I’ve just shown you and made it bigger.
+Ah, hang on. I’ve got a much bigger one here. It’s 1,440 pixels wide. Would you like it?
 
-“Pierre-Henry, I could have done that myself!”
+I’d better tell you how I made it. I took the little 330-pixel preview you’ve just opened and enlarged it.
 
-Absolutely! You could have zoomed in on the little one. Had I sent you the big one, you’d have had to download an extra 37,836 bytes to find out that I can’t see a blessed thing through either of those openings myself.
+“I could have done that myself!”
+
+Absolutely! You could have zoomed in. I was going to ask you to download an extra 37,836 bytes for the privilege. :-)
+
+For the photograph at the top of the page, I went back to the 4,608-pixel original in my photo library. That’s how I got the bars back.
 
 ## How wide would you like it?
 
@@ -73,7 +77,7 @@ So I tried **331**. One extra pixel in width. I got 10,242 bytes.
 
 At this stage, I might as well have a bit of fun. I tried every single width from 330 to 380 pixels inclusive. Guess which of the 51 files took up the most space?
 
-The 330-pixel one. The one I’ve put in this article!
+The 330-pixel one. The very one I’d decided to send you to save bandwidth!
 
 The smallest of the lot was 335 pixels wide and took up 10,138 bytes. Now, before you go off and change your export settings to 335, would you mind taking a photograph of something else? :-)
 
@@ -92,9 +96,9 @@ Mind you, keep the quotes around `1440x>`. I’d quite like ImageMagick to get m
 
 `cmp` didn’t have an awful lot to say. It exited with a status of zero. The two files were identical, right down to the last byte.
 
-If tomorrow I give you a photograph that’s 4,032 pixels wide, I’d quite like you to reduce it. Today, I’ve given you one that’s 330 pixels wide. You can leave the dimensions alone, thank you very much.
+Now try it with the two photographs. Give my script the 330-pixel preview and it leaves it alone. Give it the [4,608-pixel photograph](/images/blog/tower-full-size.webp) and it brings it down to 1,440.
 
-For the sake of 1,690 bytes, I kept the preview at its own dimensions. I did go back to my photo library, though. [Open the 4,608-pixel photograph](/images/blog/tower-full-size.webp) and zoom in on the lower window. Can you see the bars? Now go back to the little one and see if you can count them.
+And as for the 1,690 bytes I could have saved by going from 330 to 335, I’d still have to go back to my photo library to show you those bars.
 
 ## Which one did you receive?
 
@@ -102,7 +106,13 @@ For the sake of 1,690 bytes, I kept the preview at its own dimensions. I did go 
 
 Right-click on the photograph, click **Inspect**, select **Network** and tick **Disable cache** with DevTools open. Reload the page. Scroll back down to the tower. I use lazy loading, so you might have to go down the page a little bit before you see the request. Filter on `window-in-the-tower`.
 
-You should find the 330-pixel version there if you’re getting the file I built. I’ve spared you the pleasure of downloading another 50 photographs to explain to you how to save bandwidth.
+I went back to my 4,608 × 3,456 JPEG and made you a **1,920 × 1,440** WebP. Here’s what I ran on the original.
+
+```bash {linenos=false}
+magick tower-original.jpg -auto-orient -strip -resize 1920x -quality 86 window-in-the-tower.webp
+```
+
+That one takes up **393,980 bytes**. I’m quite happy to spend those extra bytes if you can actually see what I’m asking you to look at. You only fetch the full-size photograph if you click on the picture.
 
 If you’re curious, try this in the Console once you can see the photograph.
 
@@ -113,13 +123,13 @@ console.log(tower.naturalWidth)
 console.log(tower.getBoundingClientRect().width)
 ```
 
-The first one tells you which file your browser picked. The second one should give you 330 with my file. Now, have a little look at the third one. That’s how wide the photograph actually is on your page, in CSS pixels.
+The first one tells you which file your browser picked. The second one should give you 1,920 with my file. Now, have a little look at the third one. That’s how wide the photograph actually is on your page, in CSS pixels.
 
-My 720 pixels? That’s the maximum width of the body of the page. I’d forgotten about the margins on the figure. I hadn’t even asked you how wide your browser window was. And the CSS on the image itself says `max-width: 100%`. You can make the little one smaller, but I’ve never asked you to stretch it to fill the page.
+My 720 pixels? That’s the maximum width of the body of the page. I’d forgotten about the margins on the figure. I hadn’t even asked you how wide your browser window was. And the CSS on the image itself says `max-width: 100%`. So even on my laptop, you’re seeing those 1,920 pixels squeezed into a good bit less than 720.
 
 Try making the window a good bit narrower and run the last line again. How small can you make that tower without saving a single byte on the file?
 
-You may even see a different figure in the Network tab from the 11,828 bytes I’ve put in my table. Have a look at the content type and the response headers. A CDN can convert the image again and the transfer size can include the headers. On your next visit with the cache enabled, you may already have the photograph. All I’ve measured here is the size of my files.
+You may even see a different figure in the Network tab from the 393,980 bytes I measured for the photograph at the top. Have a look at the content type and the response headers. A CDN can convert the image again and the transfer size can include the headers. On your next visit with the cache enabled, you may already have the photograph. All I’ve measured here is the size of my files.
 
 ---
 
