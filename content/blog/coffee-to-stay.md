@@ -30,7 +30,7 @@ Apparently, it makes a hell of a difference to the software engineer who’s bee
 
 That would be me. :-)
 
-{{< figure src="/images/blog/coffee-to-stay.webp" alt="A small white espresso cup and saucer on a green café table." title="I’ll have mine here, thanks." caption="I’ll have mine here, thanks. – Photo by Pierre-Henry" >}}
+{{< figure src="/images/blog/coffee-to-stay.webp" alt="A small white espresso cup and saucer on a green café table." title="I’ll have mine here, thanks." caption="I’ll have mine here, thanks. At the café inside Mál og menning bookshop in Reykjavík, Iceland. – Photo by Pierre-Henry" >}}
 
 ## Didn’t you write the application?
 
