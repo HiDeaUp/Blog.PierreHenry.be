@@ -1,0 +1,130 @@
++++
+title = "I Made My Photo 30 Pixels Wider and Saved You 1,006 Bytes"
+slug = "resize-webp-tower-window"
+date = "2027-01-01T14:28:50+00:00"
+draft = false
+description = "I resized a 330-pixel photo to 360, 720 and 1,440 pixels for my Hugo blog. Run the ImageMagick commands and see which WebP you’d send to your reader."
+summary = "I’m trying to show you two little openings in a tower. How on earth did I manage to make my photograph smaller by making it 30 pixels wider?"
+tags = ["ImageMagick", "WebP", "Hugo", "web performance", "photography"]
+priority = true
+priority_topics = ["tech"]
+original_title = "Your Website Is Too Slow. Here’s How to Fix It"
+source_youtube = "https://www.youtube.com/watch?v=0BXjygfMQgM"
++++
+
+See the little opening in the tower? There’s another one just underneath it.
+
+Would you mind telling me what you can see inside?
+
+{{< figure src="/images/blog/window-in-the-tower.webp" alt="Two small dark openings, one above the other, in a square stone tower on the hill behind the rooftops." title="Can you see anything through either of them?" caption="I’ve got a very good view of the tower. I’m curious to know what the view’s like from up there. – Photo by Pierre-Henry" >}}
+
+Ah, the photograph’s a little bit too small. You’d like me to send you a bigger one?
+
+I’ve got one here that’s 1,440 pixels wide. Actually, hang on a second. Before I send it to you, I’d better tell you where I got it from.
+
+I took the little 330-pixel photograph I’ve just shown you and made it bigger.
+
+“Pierre-Henry, I could have done that myself!”
+
+Absolutely! You could have zoomed in on the little one. Had I sent you the big one, you’d have had to download an extra 37,836 bytes to find out that I can’t see a blessed thing through either of those openings myself.
+
+## How wide would you like it?
+
+[Sixteen seconds into my video](https://youtube.com/watch?v=0BXjygfMQgM&t=16s), I’m already telling you to look at the size of your images. A little bit later on, [I go back to my notes and start talking about image formats again](https://youtube.com/watch?v=0BXjygfMQgM&t=311s). PNG, JPEG, WebP, AVIF…
+
+I thought I’d try it on the very page you’re reading. I took a little JPEG preview from my photo library. It’s 330 pixels wide by 247 pixels high and takes up 28,892 bytes. I went back to that very same JPEG for each of the following examples.
+
+How did I come up with 1,440, by the way? I went into my Hugo theme and found this little variable in my CSS.
+
+```css {linenos=false}
+--width: 720px;
+```
+
+There you go. Seven hundred and twenty. Two image pixels per CSS pixel and I’ve got my 1,440. Shall I put that in my script and run it on all my pictures?
+
+Actually, let’s ask you for a much smaller favour. Would you be prepared to download an extra 30 pixels in width?
+
+## Do you want the 330 or the 360?
+
+I called the JPEG preview `tower.jpg`. Here’s my little test. I used ImageMagick 7.1.2-18 on my Mac, in a directory with just the JPEG to start with. You’ll get your own figures with your photograph and your version of the encoder.
+
+```bash {linenos=false}
+magick tower.jpg -auto-orient -strip -quality 82 tower.webp
+magick tower.jpg -auto-orient -strip -resize 360x -quality 82 tower-360.webp
+magick tower.jpg -auto-orient -strip -resize 720x -quality 82 tower-720.webp
+magick tower.jpg -auto-orient -strip -resize 1440x -quality 82 tower-1440.webp
+magick identify -format '%f %wx%h %B\n' tower*.webp
+```
+
+| File | Dimensions in pixels | Bytes |
+| --- | ---: | ---: |
+| `tower.webp` | 330 × 247 | 11,828 |
+| `tower-360.webp` | 360 × 269 | 10,822 |
+| `tower-720.webp` | 720 × 539 | 22,636 |
+| `tower-1440.webp` | 1,440 × 1,078 | 49,664 |
+
+Hang on a minute. I’ve given you 30 extra pixels in width and saved you **1,006 bytes**. I went back to check whether I’d changed the quality setting inadvertently. No, I’d left it at 82.
+
+And my big, supposedly optimised WebP is considerably heavier than the JPEG I started with!
+
+Now, why on earth did I go up by 30?
+
+So I tried **331**. One extra pixel in width. I got 10,242 bytes.
+
+At this stage, I might as well have a bit of fun. I tried every single width from 330 to 380 pixels inclusive. Guess which of the 51 files took up the most space?
+
+The 330-pixel one. The one I’ve put in this article!
+
+The smallest of the lot was 335 pixels wide and took up 10,138 bytes. Now, before you go off and change your export settings to 335, would you mind taking a photograph of something else? :-)
+
+Have a little look at the edge of one of those roofs against the sky. Change the width by one pixel and the samples along that edge can pick up a slightly different mixture of the roof and the sky. I’ve given the encoder a different picture to compress. I’d have to investigate a bit further to tell you exactly where my 1,006 bytes went.
+
+## Did you see the little greater-than sign?
+
+Here’s the one I’d put in my script, assuming I wanted to limit the width to 1,440 pixels.
+
+```bash {linenos=false}
+magick tower.jpg -auto-orient -strip -resize '1440x>' -quality 82 limit.webp
+cmp tower.webp limit.webp
+```
+
+Mind you, keep the quotes around `1440x>`. I’d quite like ImageMagick to get my greater-than sign. My shell would be only too delighted to use it to redirect the output!
+
+`cmp` didn’t have an awful lot to say. It exited with a status of zero. The two files were identical, right down to the last byte.
+
+If tomorrow I give you a photograph that’s 4,032 pixels wide, I’d quite like you to reduce it. Today, I’ve given you one that’s 330 pixels wide. You can leave the dimensions alone, thank you very much.
+
+For the sake of 1,690 bytes, I kept the preview at its own dimensions. If you really want to have a closer look at those windows, I’ll go back to the original and crop the tower for you.
+
+## Which one did you receive?
+
+[When I eventually remember where to click in Chrome](https://youtube.com/watch?v=0BXjygfMQgM&t=485s), I show you the Network tab. If you’re reading this on my blog, you can check up on me.
+
+Right-click on the photograph, click **Inspect**, select **Network** and tick **Disable cache** with DevTools open. Reload the page. Scroll back down to the tower. I use lazy loading, so you might have to go down the page a little bit before you see the request. Filter on `window-in-the-tower`.
+
+You should find the 330-pixel version there if you’re getting the file I built. I’ve spared you the pleasure of downloading another 50 photographs to explain to you how to save bandwidth.
+
+If you’re curious, try this in the Console once you can see the photograph.
+
+```javascript {linenos=false}
+const tower = document.querySelector('img[src*="window-in-the-tower"]')
+console.log(tower.currentSrc)
+console.log(tower.naturalWidth)
+console.log(tower.getBoundingClientRect().width)
+```
+
+The first one tells you which file your browser picked. The second one should give you 330 with my file. Now, have a little look at the third one. That’s how wide the photograph actually is on your page, in CSS pixels.
+
+My 720 pixels? That’s the maximum width of the body of the page. I’d forgotten about the margins on the figure. I hadn’t even asked you how wide your browser window was. And the CSS on the image itself says `max-width: 100%`. You can make the little one smaller, but I’ve never asked you to stretch it to fill the page.
+
+Try making the window a good bit narrower and run the last line again. How small can you make that tower without saving a single byte on the file?
+
+You may even see a different figure in the Network tab from the 11,828 bytes I’ve put in my table. Have a look at the content type and the response headers. A CDN can convert the image again and the transfer size can include the headers. On your next visit with the cache enabled, you may already have the photograph. All I’ve measured here is the size of my files.
+
+---
+
+Before you go, could you try the first two ImageMagick commands with a photograph of your own? If it’s 640 pixels wide, for instance, change `360x` to `641x` in the second one. Give the output files different names.
+
+[Would you mind leaving me the two file sizes under the video?](https://youtube.com/watch?v=0BXjygfMQgM) I’d love to know what happens to that extra pixel of yours. And you can keep your photograph to yourself.
+
+By the way, if you happen to have been up that tower, I’ve still got a little question for you.
