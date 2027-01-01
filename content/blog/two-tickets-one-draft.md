@@ -24,7 +24,7 @@ I’d like to try a little exercise with you before I give anybody else any work
 
 **Which of my two tickets would you reopen?**
 
-{{< figure src="/images/blog/bridge-across-the-inlet.webp" alt="A green suspension bridge stretching from the beach towards the mountains." title="I’ve tried it from both ends. Can I get all the way across?" caption="I’ve tried it from both ends. Can I get all the way across? – Photo by Pierre-Henry" >}}
+{{< figure src="/images/blog/bridge-across-the-inlet.webp" alt="The green towers and cables of Lions Gate Bridge span the water in Vancouver, with the North Shore mountains in the background." title="Lions Gate Bridge, Vancouver" caption="I took this photo of Lions Gate Bridge in Vancouver while I was out for a walk on my own. I was listening to some super interesting podcasts and doing quite a bit of thinking myself! – Photo by Pierre-Henry" >}}
 
 ## You can have whichever ticket you fancy
 
