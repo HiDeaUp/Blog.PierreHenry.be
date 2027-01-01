@@ -38,7 +38,7 @@ I’ll give you a hand. I’ll write the bit of JavaScript that prepares the boo
 
 And just to be awkward, I’ll pull both of them out of the application before I show you what’s gone wrong.
 
-{{< figure src="/images/blog/which-night-did-i-book.webp" alt="A small opening high up in an old stone wall against a blue sky." title="Any chance of a room with a view?" caption="I’d quite like to be on the other side of the wall when you lock up for the night. – Photo by Pierre-Henry" >}}
+{{< figure src="/images/blog/dublin-after-dark.webp" alt="Three lamps on the Ha’penny Bridge reflected in the River Liffey at night." title="One night in Dublin" caption="I’ve only gone for a walk. Would you mind keeping my room for me until I get back? – Photo by Pierre-Henry" >}}
 
 ## I did try it in January
 
