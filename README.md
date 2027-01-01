@@ -50,7 +50,7 @@ The importer keeps only English-ready markdown files with structured metadata, n
 
 [![Pierre-Henry](https://s.gravatar.com/avatar/a210fe61253c43c869d71eaed0e90149?s=200 "Pierre-Henry - Software AI Engineer")](https://pierrehenry.dev)
 
-**Pierre-Henry**
+**[Pierre-Henry](https://pierrehenry.be)**
 
 Passionate software AI engineer building intelligent systems to solve real-world problems.
 
