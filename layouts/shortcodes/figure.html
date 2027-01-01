@@ -1,6 +1,6 @@
 {{- $alt := .Get "alt" | default (.Get "title") | default .Page.Title -}}
 {{- $title := .Get "title" | default .Page.Title -}}
-<figure itemscope itemtype="https://schema.org/ImageObject">
+<figure{{ if .Get "wide" }} class="wide-photo"{{ end }} itemscope itemtype="https://schema.org/ImageObject">
   {{- if .Get "link" -}}
     <a href="{{ .Get "link" }}" target="_blank" rel="noopener">
   {{- end -}}

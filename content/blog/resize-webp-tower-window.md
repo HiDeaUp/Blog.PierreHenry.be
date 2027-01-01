@@ -16,7 +16,7 @@ See the little opening in the tower? There’s another one just underneath it.
 
 Would you mind telling me what you can see inside?
 
-{{< figure src="/images/blog/window-in-the-tower.webp?v=2" alt="Two small dark openings, one above the other, in a square stone tower on the hill behind the rooftops." link="/images/blog/tower-full-size.webp" title="Click to open the 4,608-pixel photograph." caption="I’ve got a very good view of the tower. I’m curious to know what the view’s like from up there. – Photo by Pierre-Henry" >}}
+{{< figure src="/images/blog/window-in-the-tower.webp?v=3" wide=true alt="Two small dark openings, one above the other, in a square stone tower on the hill behind the rooftops." link="/images/blog/tower-full-size.webp" title="Click to zoom in on the bars across the lower window." caption="I’ve got a very good view of the tower. I’m curious to know what the view’s like from up there. – Photo by Pierre-Henry" >}}
 
 Can you see the bars across the lower one? Now, would you mind having a look at [the first photograph I put on this page](/images/blog/tower-330.webp)?
 
@@ -106,13 +106,13 @@ And as for the 1,690 bytes I could have saved by going from 330 to 335, I’d st
 
 Right-click on the photograph, click **Inspect**, select **Network** and tick **Disable cache** with DevTools open. Reload the page. Scroll back down to the tower. I use lazy loading, so you might have to go down the page a little bit before you see the request. Filter on `window-in-the-tower`.
 
-I went back to my 4,608 × 3,456 JPEG and made you a **1,920 × 1,440** WebP. Here’s what I ran on the original.
+I went back to my original JPEG. This time I kept all **4,608 × 3,456 pixels**. Here’s how I made the WebP you’ve got at the top of this page.
 
 ```bash {linenos=false}
-magick tower-original.jpg -auto-orient -strip -resize 1920x -quality 86 window-in-the-tower.webp
+magick tower-original.jpg -auto-orient -strip -quality 92 window-in-the-tower.webp
 ```
 
-That one takes up **393,980 bytes**. I’m quite happy to spend those extra bytes if you can actually see what I’m asking you to look at. You only fetch the full-size photograph if you click on the picture.
+That one takes up **1,537,128 bytes**. I’m quite happy to spend those extra bytes if you can actually see what I’m asking you to look at. If you click on the photograph, you can open it in a tab of its own and zoom in.
 
 If you’re curious, try this in the Console once you can see the photograph.
 
@@ -123,13 +123,15 @@ console.log(tower.naturalWidth)
 console.log(tower.getBoundingClientRect().width)
 ```
 
-The first one tells you which file your browser picked. The second one should give you 1,920 with my file. Now, have a little look at the third one. That’s how wide the photograph actually is on your page, in CSS pixels.
+The first one tells you which file your browser picked. The second one should give you 4,608 with my file. Now, have a little look at the third one. That’s how wide the photograph actually is on your page, in CSS pixels.
 
-My 720 pixels? That’s the maximum width of the body of the page. I’d forgotten about the margins on the figure. I hadn’t even asked you how wide your browser window was. And the CSS on the image itself says `max-width: 100%`. So even on my laptop, you’re seeing those 1,920 pixels squeezed into a good bit less than 720.
+Remember my 720 pixels? Have a look at the third figure on a big screen. You might get **1,120**. How on earth did I manage to fit a 1,120-pixel photograph into 720 pixels?
+
+I cheated a little bit. Have a look at the left edge of the photograph and then at the first letter of this paragraph. I’ve let the photograph stick out on both sides. It takes up 92% of the width of your browser window, up to a maximum of 1,120 CSS pixels. The text still stops at 720.
 
 Try making the window a good bit narrower and run the last line again. How small can you make that tower without saving a single byte on the file?
 
-You may even see a different figure in the Network tab from the 393,980 bytes I measured for the photograph at the top. Have a look at the content type and the response headers. A CDN can convert the image again and the transfer size can include the headers. On your next visit with the cache enabled, you may already have the photograph. All I’ve measured here is the size of my files.
+You may even see a different figure in the Network tab from the 1,537,128 bytes I measured for the photograph at the top. Have a look at the content type and the response headers. A CDN can convert the image again and the transfer size can include the headers. On your next visit with the cache enabled, you may already have the photograph. All I’ve measured here is the size of my files.
 
 ---
 

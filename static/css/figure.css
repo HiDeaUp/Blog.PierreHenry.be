@@ -4,3 +4,14 @@
   text-align: center;
   margin-top: 0.5em;
 }
+
+.wide-photo {
+  width: min(92vw, 1120px);
+  margin-inline: calc(50% - min(46vw, 560px));
+}
+
+.wide-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
