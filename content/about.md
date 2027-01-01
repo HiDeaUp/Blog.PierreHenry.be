@@ -7,7 +7,7 @@ weight = 3
 
 # Pierre-Henry
 
-{{< figure src="/images/pierre-henry.jpg" alt="Pierre-Henry playing a compact keyboard beside a window" title="Pierre-Henry" caption="Pierre-Henry at home, making time for music and reflection." >}}
+{{< figure src="/images/pierre-henry.jpg" alt="Pierre-Henry writing on his Freewrite typewriter beside a window" title="Pierre-Henry" caption="Pierre-Henry on holiday, making time for writing, inspiration and reflection." >}}
 
 I am a passionate problem-solving and product engineer with a strong interest in open-source ecosystems and data science. I enjoy building and shipping software that turns useful ideas into clear, reliable products.
 
