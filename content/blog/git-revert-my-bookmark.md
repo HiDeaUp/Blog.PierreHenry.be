@@ -18,7 +18,7 @@ Ten minutes a day.
 
 Very good. What do I do with the book when my ten minutes are up?
 
-{{< figure src="/images/blog/my-place-in-step-up.webp" alt="My thumb on the cover of Step Up by Phanella Mayall Fine and Alice Olins." title="Ten minutes a day." caption="I’ve got the book. Has anybody got an old bus ticket? – Photo by Pierre-Henry" >}}
+{{< figure src="/images/blog/my-place-in-step-up.webp?v=2" link="/images/blog/my-place-in-step-up.webp?v=2" alt="My thumb on the cover of Step Up by Phanella Mayall Fine and Alice Olins." title="Ten minutes a day." caption="I’ve got the book. Has anybody got an old bus ticket? – Photo by Pierre-Henry" >}}
 
 I know, I could turn down the corner of the page. I can almost see some of you cringing as you’re reading this. :-)
 
