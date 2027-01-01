@@ -1,4 +1,4 @@
-# blog.pierrehenry.be
+# Blog.PierreHenry.be
 
 Minimal Hugo site for blog.pierrehenry.be, using the fantastic clean and [minimalist](https://medium.com/pierrewriter/%EF%B8%8Fim-a-minimalist-for-years-why-i-m-freaking-love-it-2f9f8ac8041) [hugo-bearblog](https://github.com/janraasch/hugo-bearblog) theme.
 
@@ -50,9 +50,7 @@ The importer keeps only English-ready markdown files with structured metadata, n
 
 [![Pierre-Henry](https://s.gravatar.com/avatar/a210fe61253c43c869d71eaed0e90149?s=200 "Pierre-Henry - Software AI Engineer")](https://pierrehenry.dev)
 
-**[Pierre-Henry](https://pierrehenry.be)**
-
-Passionate software AI engineer building intelligent systems to solve real-world problems.
+**[Pierre-Henry Soria](https://pierrehenry.be)**. A passionate software AI engineer building intelligent systems to solve real-world problems.
 
 ☕️ Enjoying this project? [Buy me a coffee](https://ko-fi.com/phenry) to support more AI innovations!
 
