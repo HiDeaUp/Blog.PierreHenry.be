@@ -16,7 +16,7 @@ See the little opening in the tower? There’s another one just underneath it.
 
 Would you mind telling me what you can see inside?
 
-{{< figure src="/images/blog/window-in-the-tower.webp" alt="Two small dark openings, one above the other, in a square stone tower on the hill behind the rooftops." title="Can you see anything through either of them?" caption="I’ve got a very good view of the tower. I’m curious to know what the view’s like from up there. – Photo by Pierre-Henry" >}}
+{{< figure src="/images/blog/window-in-the-tower.webp" alt="Two small dark openings, one above the other, in a square stone tower on the hill behind the rooftops." link="/images/blog/tower-full-size.webp" title="Click to open the 4,608-pixel photograph." caption="I’ve got a very good view of the tower. I’m curious to know what the view’s like from up there. – Photo by Pierre-Henry" >}}
 
 Ah, the photograph’s a little bit too small. You’d like me to send you a bigger one?
 
@@ -94,7 +94,7 @@ Mind you, keep the quotes around `1440x>`. I’d quite like ImageMagick to get m
 
 If tomorrow I give you a photograph that’s 4,032 pixels wide, I’d quite like you to reduce it. Today, I’ve given you one that’s 330 pixels wide. You can leave the dimensions alone, thank you very much.
 
-For the sake of 1,690 bytes, I kept the preview at its own dimensions. If you really want to have a closer look at those windows, I’ll go back to the original and crop the tower for you.
+For the sake of 1,690 bytes, I kept the preview at its own dimensions. I did go back to my photo library, though. [Open the 4,608-pixel photograph](/images/blog/tower-full-size.webp) and zoom in on the lower window. Can you see the bars? Now go back to the little one and see if you can count them.
 
 ## Which one did you receive?
 
